@@ -5,6 +5,7 @@
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0075-sort-colors) |
 | [0239-sliding-window-maximum](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
 ## Queue
 |  |
@@ -26,4 +27,20 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0075-sort-colors) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
