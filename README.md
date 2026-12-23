@@ -10,6 +10,7 @@
 | [0015-3sum](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0075-sort-colors) |
+| [0152-maximum-product-subarray](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 | [0239-sliding-window-maximum](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
 ## Queue
 |  |
@@ -60,4 +61,8 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0011-container-with-most-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
