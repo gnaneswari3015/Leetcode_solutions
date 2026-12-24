@@ -12,6 +12,7 @@
 | [0075-sort-colors](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 | [0239-sliding-window-maximum](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
+| [0704-binary-search](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0704-binary-search) |
 ## Queue
 |  |
 | ------- |
@@ -65,4 +66,8 @@
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0152-maximum-product-subarray) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
