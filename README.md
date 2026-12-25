@@ -72,4 +72,8 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0704-binary-search) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
