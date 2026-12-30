@@ -67,6 +67,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0152-maximum-product-subarray](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 ## Binary Search
 |  |
@@ -83,4 +84,16 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
+## String
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0022-generate-parentheses) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
