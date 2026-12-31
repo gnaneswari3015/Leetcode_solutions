@@ -11,6 +11,7 @@
 | [0018-4sum](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0018-4sum) |
 | [0035-search-insert-position](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0075-sort-colors) |
+| [0090-subsets-ii](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0090-subsets-ii) |
 | [0152-maximum-product-subarray](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 | [0239-sliding-window-maximum](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
 | [0704-binary-search](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0704-binary-search) |
@@ -92,8 +93,13 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0022-generate-parentheses) |
+| [0090-subsets-ii](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0090-subsets-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0022-generate-parentheses) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/gnaneswari3015/Leetcode_solutions/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
